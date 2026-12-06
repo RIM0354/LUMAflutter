@@ -69,13 +69,13 @@ Il reconnaît 4 classes : Haut, Manteau, Pantalon et Short. Dans la base, elles 
 enregistrées sous la forme Hauts, Manteaux, Pantalons et Shorts. Le professeur a indiqué en
 cours que 3 catégories suffisaient ; j'en ai pris 4.
 
-Je l'ai entraîné avec 29 photos libres de droits issues d'[Unsplash](https://unsplash.com/),
+Je l'ai entraîné avec 28 photos libres de droits issues d'[Unsplash](https://unsplash.com/),
 que j'ai triées par classe dans [`ia_images/<Classe>/`](ia_images) :
 
 | Classe | Nombre d'images |
 |--------|-----------------|
 | Haut | 8 |
-| Pantalon | 7 |
+| Pantalon | 6 |
 | Short | 6 |
 | Manteau | 8 |
 
@@ -109,9 +109,9 @@ Cliquez sur une catégorie pour afficher ses photos (dossier [`ia_images/`](ia_i
 </details>
 
 <details>
-<summary>📁 Pantalon (7 photos)</summary>
+<summary>📁 Pantalon (6 photos)</summary>
 
-<img src="ia_images/Pantalon/photo_06.jpg" width="110"> <img src="ia_images/Pantalon/photo_08.jpg" width="110"> <img src="ia_images/Pantalon/photo_09.jpg" width="110"> <img src="ia_images/Pantalon/photo_10.jpg" width="110"> <img src="ia_images/Pantalon/photo_11.jpg" width="110"> <img src="ia_images/Pantalon/photo_18.jpg" width="110"> <img src="ia_images/Pantalon/photo_22.jpg" width="110">
+<img src="ia_images/Pantalon/photo_08.jpg" width="110"> <img src="ia_images/Pantalon/photo_09.jpg" width="110"> <img src="ia_images/Pantalon/photo_10.jpg" width="110"> <img src="ia_images/Pantalon/photo_11.jpg" width="110"> <img src="ia_images/Pantalon/photo_18.jpg" width="110"> <img src="ia_images/Pantalon/photo_22.jpg" width="110">
 
 </details>
 
