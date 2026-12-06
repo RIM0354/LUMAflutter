@@ -36,10 +36,6 @@ flutter pub get
 flutter run -d chrome
 ```
 
-Quelques commandes que j'ai utilisées pendant le développement :
-
-```bash
-
 Pas besoin de configurer Firebase : le projet est déjà relié au projet Firebase
 `projet-flutter-5cdbc` (plateforme web) via `lib/firebase_options.dart`.
 
