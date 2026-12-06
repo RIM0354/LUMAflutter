@@ -79,8 +79,6 @@ que j'ai triées par classe dans [`ia_images/<Classe>/`](ia_images) :
 | Short | 6 |
 | Manteau | 8 |
 
-**Résultat** : d'après mes tests, le modèle reconnaît correctement les 26 photos d'entraînement. Sur 4 photos qu'il n'avait jamais vues (des tenues complètes, que j'ai retirées de l'entraînement), il n'en reconnaît qu'une.
-
 **Comment ça marche dans l'application** : l'utilisateur choisit une image dans ses fichiers. `web/index.html` charge TensorFlow.js et la bibliothèque Teachable Machine,
 et le modèle n'est téléchargé qu'une seule fois. Ensuite, `ClassifierService.predictCategory`
 envoie l'image au modèle (`model.predict`), qui renvoie la classe la plus probable avec sa
