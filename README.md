@@ -103,12 +103,35 @@ temps, surtout entre un manteau et un haut, ou entre un short et un pantalon.
 Les photos viennent d'[Unsplash](https://unsplash.com/) (libres de droits) et sont rangées
 dans `ia_images/<Classe>/`.
 
-Toutes les photos sont dans le dossier [`ia_images/`](ia_images) :
+Cliquez sur une catégorie pour afficher ses photos (dossier [`ia_images/`](ia_images)) :
 
-- [Haut (8 photos)](ia_images/Haut)
-- [Pantalon (7 photos)](ia_images/Pantalon)
-- [Short (6 photos)](ia_images/Short)
-- [Manteau (8 photos)](ia_images/Manteau)
+<details>
+<summary>📁 Haut (8 photos)</summary>
+
+<img src="ia_images/Haut/photo_02.jpg" width="110"> <img src="ia_images/Haut/photo_05.jpg" width="110"> <img src="ia_images/Haut/photo_12.jpg" width="110"> <img src="ia_images/Haut/photo_13.jpg" width="110"> <img src="ia_images/Haut/photo_16.jpg" width="110"> <img src="ia_images/Haut/photo_20.jpg" width="110"> <img src="ia_images/Haut/photo_24.jpg" width="110"> <img src="ia_images/Haut/photo_29.jpg" width="110">
+
+</details>
+
+<details>
+<summary>📁 Pantalon (7 photos)</summary>
+
+<img src="ia_images/Pantalon/photo_06.jpg" width="110"> <img src="ia_images/Pantalon/photo_08.jpg" width="110"> <img src="ia_images/Pantalon/photo_09.jpg" width="110"> <img src="ia_images/Pantalon/photo_10.jpg" width="110"> <img src="ia_images/Pantalon/photo_11.jpg" width="110"> <img src="ia_images/Pantalon/photo_18.jpg" width="110"> <img src="ia_images/Pantalon/photo_22.jpg" width="110">
+
+</details>
+
+<details>
+<summary>📁 Short (6 photos)</summary>
+
+<img src="ia_images/Short/photo_04.jpg" width="110"> <img src="ia_images/Short/photo_07.jpg" width="110"> <img src="ia_images/Short/photo_15.jpg" width="110"> <img src="ia_images/Short/photo_23.jpg" width="110"> <img src="ia_images/Short/photo_25.jpg" width="110"> <img src="ia_images/Short/photo_26.jpg" width="110">
+
+</details>
+
+<details>
+<summary>📁 Manteau (8 photos)</summary>
+
+<img src="ia_images/Manteau/photo_01.jpg" width="110"> <img src="ia_images/Manteau/photo_03.jpg" width="110"> <img src="ia_images/Manteau/photo_14.jpg" width="110"> <img src="ia_images/Manteau/photo_17.jpg" width="110"> <img src="ia_images/Manteau/photo_19.jpg" width="110"> <img src="ia_images/Manteau/photo_21.jpg" width="110"> <img src="ia_images/Manteau/photo_27.jpg" width="110"> <img src="ia_images/Manteau/photo_30.jpg" width="110">
+
+</details>
 
 ---
 
