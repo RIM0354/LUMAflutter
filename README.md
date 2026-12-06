@@ -39,10 +39,6 @@ flutter run -d chrome
 Quelques commandes que j'ai utilisées pendant le développement :
 
 ```bash
-flutter analyze     # analyse statique du code
-flutter test        # tests unitaires
-flutter build web   # version de production dans build/web
-```
 
 Pas besoin de configurer Firebase : le projet est déjà relié au projet Firebase
 `projet-flutter-5cdbc` (plateforme web) via `lib/firebase_options.dart`.
@@ -224,4 +220,4 @@ C
 
 ## Dépôt Git
 
-Lien du dépôt : lien à ajouter
+Lien du dépôt : https://github.com/RIM0354/LUMAflutter
