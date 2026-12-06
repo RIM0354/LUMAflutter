@@ -7,7 +7,7 @@ import 'tm_classifier_stub.dart'
 
 class ClassifierService {
   static const modelUrl =
-      'https://teachablemachine.withgoogle.com/models/sp9maUQXo/';
+      'https://teachablemachine.withgoogle.com/models/iBF2J7tWC/';
 
   static const minProbability = 0.4;
   static const minLead = 0.10;

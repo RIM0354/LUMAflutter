@@ -63,23 +63,23 @@ Quand on ajoute un vêtement, on ne choisit pas sa catégorie : elle est déduit
 Pour ça, j'ai entraîné un modèle de classification d'images sur
 [Teachable Machine](https://teachablemachine.withgoogle.com/) (Google), qui fonctionne par
 transfert d'apprentissage à partir de MobileNet. Mon modèle est en ligne ici :
-https://teachablemachine.withgoogle.com/models/sp9maUQXo/
+https://teachablemachine.withgoogle.com/models/iBF2J7tWC/
 
 Il reconnaît 4 classes : Haut, Manteau, Pantalon et Short. Dans la base, elles sont
 enregistrées sous la forme Hauts, Manteaux, Pantalons et Shorts. Le professeur a indiqué en
 cours que 3 catégories suffisaient ; j'en ai pris 4.
 
-Je l'ai entraîné avec 28 photos libres de droits issues d'[Unsplash](https://unsplash.com/),
+Je l'ai entraîné avec 26 photos libres de droits issues d'[Unsplash](https://unsplash.com/),
 que j'ai triées par classe dans [`ia_images/<Classe>/`](ia_images) :
 
 | Classe | Nombre d'images |
 |--------|-----------------|
-| Haut | 8 |
-| Pantalon | 6 |
+| Haut | 7 |
+| Pantalon | 5 |
 | Short | 6 |
 | Manteau | 8 |
 
-**Résultat** : d'après mes tests, le modèle est fiable à environ 80 %.
+**Résultat** : d'après mes tests, le modèle reconnaît correctement les 26 photos d'entraînement. Sur 4 photos qu'il n'avait jamais vues (des tenues complètes, que j'ai retirées de l'entraînement), il n'en reconnaît qu'une.
 
 **Comment ça marche dans l'application** : l'utilisateur choisit une image dans ses fichiers. `web/index.html` charge TensorFlow.js et la bibliothèque Teachable Machine,
 et le modèle n'est téléchargé qu'une seule fois. Ensuite, `ClassifierService.predictCategory`
@@ -91,7 +91,7 @@ si elle a au moins 10 points d'avance sur la deuxième. Sinon, ou en cas d'erreu
 catégorie vaut « Inconnue ». Les probabilités de chaque classe s'affichent dans la console,
 et l'application ne plante jamais.
 
-**Limite** : avec seulement 6 à 8 photos par classe, le modèle se trompe encore de temps en
+**Limite** : avec seulement 5 à 8 photos par classe, le modèle se trompe encore de temps en
 temps, surtout entre un manteau et un haut, ou entre un short et un pantalon.
 
 ### Images d'entraînement
@@ -102,23 +102,23 @@ dans `ia_images/<Classe>/`.
 Cliquez sur une catégorie pour afficher ses photos (dossier [`ia_images/`](ia_images)) :
 
 <details>
-<summary>📁 Haut (8 photos)</summary>
+<summary>📁 Haut (7 photos)</summary>
 
-<img src="ia_images/Haut/photo_02.jpg" width="110"> <img src="ia_images/Haut/photo_05.jpg" width="110"> <img src="ia_images/Haut/photo_12.jpg" width="110"> <img src="ia_images/Haut/photo_13.jpg" width="110"> <img src="ia_images/Haut/photo_16.jpg" width="110"> <img src="ia_images/Haut/photo_20.jpg" width="110"> <img src="ia_images/Haut/photo_24.jpg" width="110"> <img src="ia_images/Haut/photo_29.jpg" width="110">
+<img src="ia_images/Haut/photo_02.jpg" width="110"> <img src="ia_images/Haut/photo_05.jpg" width="110"> <img src="ia_images/Haut/photo_12.jpg" width="110"> <img src="ia_images/Haut/photo_13.jpg" width="110"> <img src="ia_images/Haut/photo_20.jpg" width="110"> <img src="ia_images/Haut/photo_24.jpg" width="110"> <img src="ia_images/Haut/photo_29.jpg" width="110">
 
 </details>
 
 <details>
-<summary>📁 Pantalon (6 photos)</summary>
+<summary>📁 Pantalon (5 photos)</summary>
 
-<img src="ia_images/Pantalon/photo_08.jpg" width="110"> <img src="ia_images/Pantalon/photo_09.jpg" width="110"> <img src="ia_images/Pantalon/photo_10.jpg" width="110"> <img src="ia_images/Pantalon/photo_11.jpg" width="110"> <img src="ia_images/Pantalon/photo_18.jpg" width="110"> <img src="ia_images/Pantalon/photo_22.jpg" width="110">
+<img src="ia_images/Pantalon/photo_08.jpg" width="110"> <img src="ia_images/Pantalon/photo_09.jpg" width="110"> <img src="ia_images/Pantalon/photo_10.jpg" width="110"> <img src="ia_images/Pantalon/photo_18.jpg" width="110"> <img src="ia_images/Pantalon/photo_22.jpg" width="110">
 
 </details>
 
 <details>
 <summary>📁 Short (6 photos)</summary>
 
-<img src="ia_images/Short/photo_04.jpg" width="110"> <img src="ia_images/Short/photo_07.jpg" width="110"> <img src="ia_images/Short/photo_15.jpg" width="110"> <img src="ia_images/Short/photo_23.jpg" width="110"> <img src="ia_images/Short/photo_25.jpg" width="110"> <img src="ia_images/Short/photo_26.jpg" width="110">
+<img src="ia_images/Short/photo_04.jpg" width="110"> <img src="ia_images/Short/photo_07.jpg" width="110"> <img src="ia_images/Short/photo_15.jpg" width="110"> <img src="ia_images/Short/photo_25.jpg" width="110"> <img src="ia_images/Short/photo_26.jpg" width="110"> <img src="ia_images/Short/photo_28.jpg" width="110">
 
 </details>
 
@@ -204,7 +204,7 @@ test/                          tests unitaires
 - **Seuil de l'IA** : au début, le seuil était à 50 %, et un vrai pantalon reconnu à 46,9 %
   s'affichait « Inconnue ». Je l'ai baissé à 40 % et j'ai ajouté la règle des 10 points
   d'avance.
-- **Peu de photos** : avec 6 à 8 photos par classe, le modèle confond parfois manteau et
+- **Peu de photos** : avec 5 à 8 photos par classe, le modèle confond parfois manteau et
   haut, ou short et pantalon.
 
 
