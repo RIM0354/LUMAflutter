@@ -73,14 +73,14 @@ Il reconnaît 4 classes : Haut, Manteau, Pantalon et Short. Dans la base, elles 
 enregistrées sous la forme Hauts, Manteaux, Pantalons et Shorts. Le professeur a indiqué en
 cours que 3 catégories suffisaient ; j'en ai pris 4.
 
-Je l'ai entraîné avec 30 photos libres de droits issues d'[Unsplash](https://unsplash.com/),
+Je l'ai entraîné avec 29 photos libres de droits issues d'[Unsplash](https://unsplash.com/),
 que j'ai triées par classe dans [`ia_images/<Classe>/`](ia_images) :
 
 | Classe | Nombre d'images |
 |--------|-----------------|
 | Haut | 8 |
 | Pantalon | 7 |
-| Short | 6 (7 photos dans le dossier, 6 importées dans Teachable Machine) |
+| Short | 6 |
 | Manteau | 8 |
 
 **Résultat** : d'après mes tests, le modèle est fiable à environ 80 %.
@@ -111,9 +111,9 @@ dans `ia_images/<Classe>/`.
 
 <img src="ia_images/Pantalon/photo_06.jpg" width="110"> <img src="ia_images/Pantalon/photo_08.jpg" width="110"> <img src="ia_images/Pantalon/photo_09.jpg" width="110"> <img src="ia_images/Pantalon/photo_10.jpg" width="110"> <img src="ia_images/Pantalon/photo_11.jpg" width="110"> <img src="ia_images/Pantalon/photo_18.jpg" width="110"> <img src="ia_images/Pantalon/photo_22.jpg" width="110">
 
-#### Short (7)
+#### Short (6)
 
-<img src="ia_images/Short/photo_04.jpg" width="110"> <img src="ia_images/Short/photo_07.jpg" width="110"> <img src="ia_images/Short/photo_15.jpg" width="110"> <img src="ia_images/Short/photo_23.jpg" width="110"> <img src="ia_images/Short/photo_25.jpg" width="110"> <img src="ia_images/Short/photo_26.jpg" width="110"> <img src="ia_images/Short/photo_28.jpg" width="110">
+<img src="ia_images/Short/photo_04.jpg" width="110"> <img src="ia_images/Short/photo_07.jpg" width="110"> <img src="ia_images/Short/photo_15.jpg" width="110"> <img src="ia_images/Short/photo_23.jpg" width="110"> <img src="ia_images/Short/photo_25.jpg" width="110"> <img src="ia_images/Short/photo_26.jpg" width="110">
 
 #### Manteau (8)
 
@@ -141,11 +141,11 @@ noir, lignes fines, titres en majuscules espacées et boutons noirs à angles dr
 rendre l'application plus vivante, j'ai ajouté des effets 3D faits uniquement avec Flutter,
 sans bibliothèque externe :
 
-- les cartes des vêtements s'inclinent en 3D quand on passe la souris dessus ;
+- sur la page Acheter, les cartes des vêtements s'inclinent en 3D quand on passe la souris dessus (les lignes du panier restent fixes, pour pouvoir cliquer facilement sur la croix) ;
 - les changements de page se font avec un fondu, un léger zoom et une rotation 3D ;
 - la photo « vole » de la liste vers la page détail (animation Hero), puis pivote en 3D ;
 - la carte de connexion flotte doucement ;
-- les vêtements apparaissent en cascade et le total du panier s'anime quand il change.
+- les vêtements apparaissent en cascade (page Acheter et panier), et le total du panier s'anime quand il change.
 
 Tout le thème (couleurs, typographie, boutons) est regroupé dans `lib/theme/app_theme.dart`.
 L'onglet actif de la barre du bas est en orange vif pour bien le distinguer des autres.
